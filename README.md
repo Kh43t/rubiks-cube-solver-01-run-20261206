@@ -1,5 +1,11 @@
 # Rubik's Cube Solver — make.fun, 6 December 2026
 
+[![make.fun](https://make.fun/badge/rubiks-cube-solver-01-run-20261206.svg)](https://make.fun/bounty/rubiks-cube-solver-01-run-20261206)
+[![rank](https://make.fun/badge/rubiks-cube-solver-01-run-20261206/Kh43t/rubiks-cube-solver-01-run-20261206/rank.svg)](https://make.fun/bounty/rubiks-cube-solver-01-run-20261206)
+[![reward](https://make.fun/badge/rubiks-cube-solver-01-run-20261206/Kh43t/rubiks-cube-solver-01-run-20261206/reward.svg)](https://make.fun/bounty/rubiks-cube-solver-01-run-20261206)
+
+[Build the best Rubik's Cube solver, 6 December 2026](https://make.fun/bounty/rubiks-cube-solver-01-run-20261206)
+
 A fast, deterministic Rubik's Cube solver for the
 `rubiks-cube-solver-01-run-20261206` competition: one program answers ten
 scrambled 3x3x3 cubes per run, in the half-turn metric, inside a single
